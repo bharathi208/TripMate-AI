@@ -1,8 +1,9 @@
 # TripMate AI — Multi-Agent Travel Planning & Recommendation System
 
-**Live Frontend:** [https://ais-pre-ombgwhntohi5unb3avi5pu-1046424917312.asia-southeast1.run.app](https://ais-pre-ombgwhntohi5unb3avi5pu-1046424917312.asia-southeast1.run.app)
+**Live App (Development Preview):** [https://ais-dev-ombgwhntohi5unb3avi5pu-1046424917312.asia-southeast1.run.app](https://ais-dev-ombgwhntohi5unb3avi5pu-1046424917312.asia-southeast1.run.app) *(signed-in owner preview)*  
+**Public Share URL:** `https://ais-pre-ombgwhntohi5unb3avi5pu-1046424917312.asia-southeast1.run.app` *(activates after publishing the app from AI Studio)*
 
-> **Note:** The link above is the hosted preview URL. If you deploy a new revision via the Publish panel, update this link with your published URL.
+> **Deployment Note:** Open **Publish** in AI Studio to deploy the container live so the public URL stops returning `404`. If your deployment generates a different public URL, update the links above.
 
 ---
 
