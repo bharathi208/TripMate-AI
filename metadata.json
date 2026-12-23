@@ -1,0 +1,6 @@
+{
+  "name": "TripMate AI",
+  "description": "Intelligent multi-agent travel planning workspace that coordinates specialized AI agents to research flights, hotels, day-by-day itineraries, expense estimates, and personalized recommendations with checkpointed session threads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
